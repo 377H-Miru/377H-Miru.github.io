@@ -59,7 +59,7 @@
       "title_en": "EUOS25 challenge, Fluorescence Prediction Track: Winner",
       "date": "2026-02-04",
       "url": "https://ochem.eu/static/challenge2025.do",
-      "result_url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15002662/v1",
+      "result_url": "https://authors.elsevier.com/sd/article/S2472-6303(26)00106-8",
       "blog_url": "/posts/2026-02-25-euos25-review",
       "authors_ja": "位田 佳唯斗(博士前期課程1年), 岩下 悠馬(博士前期課程2年), 植沢 芳広(教授)",
       "authors_en": "Kaito Inden (M1), Yuma Iwashita (M2), Prof. Yoshihiro Uesawa",
@@ -202,19 +202,20 @@
       "description_en": "Proposes a stacking method for toxicity prediction that explicitly integrates local fragment features and whole-molecule descriptors."
     },
     {
-      "id": "euos25-chemrxiv",
-      "status": "preprint",
-      "title_ja": "Multimodal Machine Learning and Sequential Stacking Strategy for Optical Property Prediction: EUOS25 Challenge",
-      "title_en": "Multimodal Machine Learning and Sequential Stacking Strategy for Optical Property Prediction: EUOS25 Challenge",
+      "id": "euos25-slas",
+      "status": "published",
+      "title_ja": "Multimodal descriptor integration and two-tier sequential stacking for structure-based prediction of compound autofluorescence in the EUOS25 Challenge",
+      "title_en": "Multimodal descriptor integration and two-tier sequential stacking for structure-based prediction of compound autofluorescence in the EUOS25 Challenge",
       "authors_ja": "植沢 芳広*, <b>宮原 渉</b>, 岩下 悠馬, 位田 佳唯斗",
       "authors_en": "Yoshihiro Uesawa*, <b>Wataru Miyahara</b>, Yuma Iwashita, Kaito Inden",
-      "journal_ja": "ChemRxiv (Preprint)",
-      "journal_en": "ChemRxiv (Preprint)",
-      "date": "2026-05-04",
-      "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15002662/v1",
-      "doi": "10.26434/chemrxiv.15002662/v1",
-      "description_ja": "EUOS25 challenge 蛍光予測部門で用いた特徴量と直列スタッキングモデルに関するプレプリント。",
-      "description_en": "Preprint describing the features and the sequential stacking model used in the Fluorescence track of the EUOS25 challenge."
+      "journal_ja": "SLAS Technology",
+      "journal_en": "SLAS Technology",
+      "date": "2026-12-01",
+      "url": "https://authors.elsevier.com/sd/article/S2472-6303(26)00106-8",
+      "preprint_url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15002662/v1",
+      "doi": "",
+      "description_ja": "EUOS25 challenge 蛍光予測部門で用いた特徴量統合と2段階直列スタッキングモデルに関する原著論文。",
+      "description_en": "Journal article describing the feature integration and two-tier sequential stacking model used in the Fluorescence track of the EUOS25 challenge."
     }
   ],
   "education": [
