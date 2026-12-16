@@ -1,6 +1,19 @@
 {
   "awards": [
     {
+      "id": "mpu-award-3",
+      "tag": "University",
+      "title_ja": "明治薬科大学「次世代を担う研究者育成奨励金」 受賞 (3回目)",
+      "title_en": "Meiji Pharmaceutical University 'Next-Generation Researcher Development Incentive Award' (3rd Award)",
+      "date": "2026-11",
+      "url": "https://www.my-pharm.ac.jp/",
+      "result_url": "https://www.my-pharm.ac.jp/",
+      "authors_ja": "-",
+      "authors_en": "-",
+      "description_ja": "日本医療薬学会 第9回フレッシャーズ・カンファランスにおける「優秀演題発表賞」の受賞成果に基づき選出。",
+      "description_en": "Selected following the Outstanding Presentation Award at The 9th JSPHCS Freshers Conference."
+    },
+    {
       "id": "jsphcs9-award",
       "tag": "Academic",
       "title_ja": "日本医療薬学会 第9回フレッシャーズ・カンファランス 優秀演題発表賞 受賞",
